@@ -7,5 +7,5 @@
 
 ## Pytorch support
 
-https://pytorch.org/tutorials/recipes/recipes/amp_recipe.html
-https://pytorch.org/docs/stable/amp.html#gradient-scaling
+ - https://pytorch.org/tutorials/recipes/recipes/amp_recipe.html
+ - https://pytorch.org/docs/stable/amp.html#gradient-scaling
